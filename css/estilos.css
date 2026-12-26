@@ -1,0 +1,69 @@
+/* Variables: colores, tipografía y espacios */
+:root {
+  --color-principal: #1f5c57;
+  --color-fondo: #f6f5f1;
+  --color-superficie: #ffffff;
+  --color-texto: #1f2a2a;
+  --color-borde: #687775;
+  --fuente: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --espacio: 1rem;
+  --radio: 0.5rem;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: auto 1fr auto;
+  min-height: 100vh;
+  margin: 0;
+  background: var(--color-fondo);
+  color: var(--color-texto);
+  font-family: var(--fuente);
+  line-height: 1.5;
+}
+
+main {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: calc(var(--espacio) * 2);
+  width: 100%;
+  max-width: 70rem;
+  margin: 0 auto;
+  padding: var(--espacio);
+}
+
+section {
+  padding: var(--espacio);
+  background: var(--color-superficie);
+  border-radius: var(--radio);
+}
+
+h1,
+h2,
+h3 {
+  color: var(--color-principal);
+  line-height: 1.2;
+}
+
+header,
+footer {
+  padding: var(--espacio);
+  background: var(--color-principal);
+  color: var(--color-superficie);
+}
+
+footer {
+  text-align: center;
+}
+
+@media (min-width: 40rem) {
+  section {
+    padding: calc(var(--espacio) * 2);
+  }
+}
