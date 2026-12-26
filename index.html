@@ -15,6 +15,7 @@
         <li><a href="#idea">La idea</a></li>
         <li><a href="#buscar">Buscar</a></li>
         <li><a href="#publicar">Publicar propiedad</a></li>
+        <li><a href="#propietarios">Propietarios</a></li>
       </ul>
     </nav>
   </header>
@@ -177,10 +178,20 @@
         <button type="reset">Limpiar</button>
       </form>
     </section>
+
+    <section id="propietarios" aria-labelledby="titulo-propietarios">
+      <h2 id="titulo-propietarios">Propietarios de ejemplo</h2>
+      <p>Datos ficticios de la API pública JSONPlaceholder. No son usuarios reales de Posento.</p>
+      <button type="button" id="boton-propietarios">Ver propietarios</button>
+      <!-- role="status": el lector de pantalla anuncia los mensajes de carga y error -->
+      <p id="estado-propietarios" role="status"></p>
+      <div id="lista-propietarios"></div>
+    </section>
   </main>
 
   <footer>
     <p>Proyecto final de Aplicaciones Web. Equipo: Jhon Rios, Justyn Castro y Mecias Cedeño.</p>
   </footer>
+  <script src="js/app.js" defer></script>
 </body>
 </html>
