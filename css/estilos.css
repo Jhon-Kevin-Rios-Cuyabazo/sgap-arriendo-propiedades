@@ -245,3 +245,18 @@ button:focus-visible {
     margin: 0 auto;
   }
 }
+
+/* Propietarios de ejemplo */
+#boton-propietarios {
+  justify-self: start;
+}
+
+#lista-propietarios {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  gap: var(--espacio);
+}
+
+#lista-propietarios article {
+  overflow-wrap: anywhere;
+}
