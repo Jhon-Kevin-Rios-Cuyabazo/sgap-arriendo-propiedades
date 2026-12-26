@@ -7,4 +7,4 @@ Proyecto final de la materia Aplicaciones Web.
 
 - Jhon Kevin Rios Cuyabazo
 - Justyn Moises Castro Palma
-- Mecias Saul Ceño Briones
+- Mecias Saul Cedeño Briones
