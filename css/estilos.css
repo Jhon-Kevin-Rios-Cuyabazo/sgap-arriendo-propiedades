@@ -84,7 +84,7 @@ header p {
 nav ul {
   display: flex;
   flex-wrap: wrap;
-  gap: var(--espacio);
+  gap: 0 var(--espacio);
   margin: 0;
   padding: 0;
   list-style: none;
